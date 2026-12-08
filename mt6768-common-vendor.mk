@@ -488,6 +488,7 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.videotelephony@1.0 \
     com.google.android.widevine.nonupdatable \
     ImsService \
+    LPPeService \
     MtkGbaService \
     MtkTelephonyAssist \
     mediatek-ims-base \
